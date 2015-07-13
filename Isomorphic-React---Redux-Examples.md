@@ -1,0 +1,1 @@
+Demonstrating isomorphic React and Flux architecture using Redux.
